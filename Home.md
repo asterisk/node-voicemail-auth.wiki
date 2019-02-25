@@ -1,1 +1,1 @@
-Welcome to the node-voicemail-auth wiki! BY: MOHAMMED ISRAIL
+Welcome to the node-voicemail-auth wiki!
